@@ -1,6 +1,6 @@
 {
  "host": "theguysaccount.github.io",
- "changed_at": "2026-11-27",
+ "changed_at": "2026-11-28",
  "grace_days": 3,
  "sites": [
   {
@@ -151,7 +151,7 @@
     {
      "url": "https://data.americav2.org/sitemap.xml",
      "type": "urlset",
-     "count": 8158,
+     "count": 8169,
      "children": []
     }
    ],
@@ -240,8 +240,8 @@
    "sitemaps": [
     {
      "url": "https://publish.charitology.com/sitemap.xml",
-     "type": "urlset",
-     "count": 598,
+     "type": "sitemapindex",
+     "count": 5,
      "children": []
     }
    ],
