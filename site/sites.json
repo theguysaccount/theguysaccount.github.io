@@ -1,6 +1,6 @@
 {
  "host": "theguysaccount.github.io",
- "changed_at": "2026-11-28",
+ "changed_at": "2026-11-30",
  "grace_days": 3,
  "sites": [
   {
@@ -343,7 +343,7 @@
    "url": "https://scores.silicontank.com/",
    "kind": "domain",
    "title": "This week's biggest startup raises from SEC Form D filings | Raise Scoreboard",
-   "description": "Week 47, 2026 (Nov 16–22): $2.70B raised across 264 new Form D filings. Top raise: Linework USA INC. ($326M). League tables by sector, standings by state, updated daily.",
+   "description": "Week 48, 2026 (Nov 23–29): $1.87B raised across 179 new Form D filings. Top raise: Enterprise Housing Partners 51 Limited Partnership ($406M). League tables by sector, standings by state, updated daily.",
    "source": "https://github.com/theguysaccount/espn-of-venture",
    "sitemaps": [
     {
@@ -353,11 +353,11 @@
      "children": [
       {
        "loc": "https://scores.silicontank.com/sitemap-pages.xml",
-       "lastmod": "2026-11-20"
+       "lastmod": "2026-11-27"
       },
       {
        "loc": "https://scores.silicontank.com/sitemap-companies-1.xml",
-       "lastmod": "2026-11-20"
+       "lastmod": "2026-11-27"
       }
      ]
     }
@@ -376,7 +376,7 @@
     {
      "url": "https://theguysaccount.github.io/family-creed-generator/sitemap.xml",
      "type": "urlset",
-     "count": 58,
+     "count": 59,
      "children": []
     }
    ],
@@ -388,7 +388,7 @@
    "url": "https://fraudbad.com/",
    "kind": "domain",
    "title": "Government Spending Fraud Cases by State & Agency | FraudBad",
-   "description": "Track 43 U.S. government spending fraud cases and $2.98T in federal improper payments by state, agency, and program — every figure cited to OIG, DOJ, and GAO.",
+   "description": "Track 43 U.S. government spending fraud cases and $3.18T in federal improper payments by state, agency, and program — every figure cited to OIG, DOJ, and GAO.",
    "source": "https://github.com/theguysaccount/fraudbad",
    "sitemaps": [
     {
