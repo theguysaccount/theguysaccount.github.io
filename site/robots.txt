@@ -20,7 +20,6 @@ Sitemap: https://theguysaccount.github.io/family-creed-generator/sitemap.xml
 Sitemap: https://theguysaccount.github.io/gpt-book-movie-recommender/sitemap.xml
 Sitemap: https://theguysaccount.github.io/independents-win-tracker/sitemap.xml
 Sitemap: https://theguysaccount.github.io/kids-gamified-finance-app/sitemap.xml
-Sitemap: https://theguysaccount.github.io/landosaur-land-marketplace/sitemap.xml
 Sitemap: https://theguysaccount.github.io/life-incremental-game/sitemap.xml
 Sitemap: https://theguysaccount.github.io/mealprep-business-os/sitemap.xml
 Sitemap: https://theguysaccount.github.io/meme-search-engine/sitemap.xml
@@ -47,7 +46,6 @@ Sitemap: https://charities.systemicaltruism.org/sitemap.xml
 Sitemap: https://play.coherencequest.com/sitemap.xml
 Sitemap: https://app.soulmatecheck.com/sitemap.xml
 Sitemap: https://data.democracys.org/sitemap.xml
-Sitemap: https://market.droid.org/sitemap.xml
 Sitemap: https://scores.silicontank.com/sitemap.xml
 Sitemap: https://fraudbad.com/sitemap.xml
 Sitemap: https://humanityschecklist.org/sitemap.xml

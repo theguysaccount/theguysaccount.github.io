@@ -1,6 +1,6 @@
 {
  "host": "theguysaccount.github.io",
- "changed_at": "2026-11-30",
+ "changed_at": "2026-12-02",
  "grace_days": 3,
  "sites": [
   {
@@ -32,7 +32,7 @@
     {
      "url": "https://theguysaccount.github.io/ai-board-game-maker/sitemap.xml",
      "type": "urlset",
-     "count": 52,
+     "count": 53,
      "children": []
     }
    ],
@@ -321,24 +321,6 @@
    "failing_since": null
   },
   {
-   "repo": "droid-org",
-   "url": "https://market.droid.org/",
-   "kind": "domain",
-   "title": "Droid Market — Supply Chain, Robotics & Capital Formation",
-   "description": "Droid Market (market.droid.org) focuses on supply chain, robotics, and capital formation. Demand is a clock. Supply is a curve.",
-   "source": "https://github.com/theguysaccount/droid-org",
-   "sitemaps": [
-    {
-     "url": "https://market.droid.org/sitemap.xml",
-     "type": "urlset",
-     "count": 1,
-     "children": []
-    }
-   ],
-   "first_seen": "2026-10-25",
-   "failing_since": null
-  },
-  {
    "repo": "espn-of-venture",
    "url": "https://scores.silicontank.com/",
    "kind": "domain",
@@ -578,24 +560,6 @@
      "url": "https://index.grounded.to/sitemap.xml",
      "type": "urlset",
      "count": 3171,
-     "children": []
-    }
-   ],
-   "first_seen": "2026-11-22",
-   "failing_since": null
-  },
-  {
-   "repo": "landosaur-land-marketplace",
-   "url": "https://theguysaccount.github.io/landosaur-land-marketplace/",
-   "kind": "path",
-   "title": "Land for Sale Map, 50-State Land Prices & Parcel Analyzer | Landosaur",
-   "description": "Search 14,007 official government, tax-sale, state trust, and land-bank parcels across Alaska, Arkansas, California, Michigan, Missouri, Wisconsin on one interactive map, plus 50-state USDA/FHFA land prices per acre, GIS flood & aerial layers, 29 buyer guides, and a land valuation workbench.",
-   "source": "https://github.com/theguysaccount/landosaur-land-marketplace",
-   "sitemaps": [
-    {
-     "url": "https://theguysaccount.github.io/landosaur-land-marketplace/sitemap.xml",
-     "type": "urlset",
-     "count": 2,
      "children": []
     }
    ],
@@ -1042,7 +1006,7 @@
     {
      "url": "https://theguysaccount.github.io/symbaiosis-ai-video-editor/sitemap.xml",
      "type": "urlset",
-     "count": 12,
+     "count": 13,
      "children": []
     }
    ],
