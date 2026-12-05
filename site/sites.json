@@ -1,6 +1,6 @@
 {
  "host": "theguysaccount.github.io",
- "changed_at": "2026-12-04",
+ "changed_at": "2026-12-05",
  "grace_days": 3,
  "sites": [
   {
@@ -86,7 +86,7 @@
     {
      "url": "https://theguysaccount.github.io/aligned-action-candidate-matcher/sitemap.xml",
      "type": "urlset",
-     "count": 850,
+     "count": 854,
      "children": []
     }
    ],
@@ -151,7 +151,7 @@
     {
      "url": "https://data.americav2.org/sitemap.xml",
      "type": "urlset",
-     "count": 8169,
+     "count": 8174,
      "children": []
     }
    ],
@@ -488,13 +488,13 @@
    "url": "https://theguysaccount.github.io/independents-win-tracker/",
    "kind": "path",
    "title": "2026 results for independent candidates, and party-line voting in Congress | Independents Tracker",
-   "description": "How Kalshi and Polymarket resolved the 2026 House and Senate races of 11 independent candidates, with links to each market and the states' official results, plus a party-line score for every member of Congress.",
+   "description": "How Kalshi and Polymarket resolved the 2026 House and Senate races of 10 independent candidates, with links to each market and the states' official results, plus a party-line score for every member of Congress.",
    "source": "https://github.com/theguysaccount/independents-win-tracker",
    "sitemaps": [
     {
      "url": "https://theguysaccount.github.io/independents-win-tracker/sitemap.xml",
      "type": "urlset",
-     "count": 573,
+     "count": 574,
      "children": []
     }
    ],
@@ -892,7 +892,7 @@
    "url": "https://board.howcouldihelp.com/",
    "kind": "domain",
    "title": "The attention gap: preventable causes of death ranked by how little attention they get",
-   "description": "35 preventable causes of death ranked by Wikipedia views per death, from household air pollution (0.0041 views per death) to rabies. Every toll sourced and dated. Then get one assignment matched to what you can do.",
+   "description": "35 preventable causes of death ranked by Wikipedia views per death, from household air pollution (0.0038 views per death) to rabies. Every toll sourced and dated. Then get one assignment matched to what you can do.",
    "source": "https://github.com/theguysaccount/response-ability-attention-gap-board",
    "sitemaps": [
     {
