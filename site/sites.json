@@ -1,6 +1,6 @@
 {
  "host": "theguysaccount.github.io",
- "changed_at": "2026-12-05",
+ "changed_at": "2026-12-06",
  "grace_days": 3,
  "sites": [
   {
@@ -1136,51 +1136,51 @@
      "children": [
       {
        "loc": "https://whofunds.systemicaltruism.org/sitemap-1.xml.gz",
-       "lastmod": "2026-12-03"
+       "lastmod": "2026-12-05"
       },
       {
        "loc": "https://whofunds.systemicaltruism.org/sitemap-2.xml.gz",
-       "lastmod": "2026-12-03"
+       "lastmod": "2026-12-05"
       },
       {
        "loc": "https://whofunds.systemicaltruism.org/sitemap-3.xml.gz",
-       "lastmod": "2026-12-03"
+       "lastmod": "2026-12-05"
       },
       {
        "loc": "https://whofunds.systemicaltruism.org/sitemap-4.xml.gz",
-       "lastmod": "2026-12-03"
+       "lastmod": "2026-12-05"
       },
       {
        "loc": "https://whofunds.systemicaltruism.org/sitemap-5.xml.gz",
-       "lastmod": "2026-12-03"
+       "lastmod": "2026-12-05"
       },
       {
        "loc": "https://whofunds.systemicaltruism.org/sitemap-6.xml.gz",
-       "lastmod": "2026-12-03"
+       "lastmod": "2026-12-05"
       },
       {
        "loc": "https://whofunds.systemicaltruism.org/sitemap-7.xml.gz",
-       "lastmod": "2026-12-03"
+       "lastmod": "2026-12-05"
       },
       {
        "loc": "https://whofunds.systemicaltruism.org/sitemap-8.xml.gz",
-       "lastmod": "2026-12-03"
+       "lastmod": "2026-12-05"
       },
       {
        "loc": "https://whofunds.systemicaltruism.org/sitemap-9.xml.gz",
-       "lastmod": "2026-12-03"
+       "lastmod": "2026-12-05"
       },
       {
        "loc": "https://whofunds.systemicaltruism.org/sitemap-10.xml.gz",
-       "lastmod": "2026-12-03"
+       "lastmod": "2026-12-05"
       },
       {
        "loc": "https://whofunds.systemicaltruism.org/sitemap-11.xml.gz",
-       "lastmod": "2026-12-03"
+       "lastmod": "2026-12-05"
       },
       {
        "loc": "https://whofunds.systemicaltruism.org/sitemap-12.xml.gz",
-       "lastmod": "2026-12-03"
+       "lastmod": "2026-12-05"
       }
      ]
     }
