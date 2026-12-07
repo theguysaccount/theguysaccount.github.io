@@ -1,6 +1,6 @@
 {
  "host": "theguysaccount.github.io",
- "changed_at": "2026-12-06",
+ "changed_at": "2026-12-07",
  "grace_days": 3,
  "sites": [
   {
@@ -325,7 +325,7 @@
    "url": "https://scores.silicontank.com/",
    "kind": "domain",
    "title": "This week's biggest startup raises from SEC Form D filings | Raise Scoreboard",
-   "description": "Week 48, 2026 (Nov 23–29): $1.87B raised across 179 new Form D filings. Top raise: Enterprise Housing Partners 51 Limited Partnership ($406M). League tables by sector, standings by state, updated daily.",
+   "description": "Week 49, 2026 (Nov 30 – Dec 6): $4.17B raised across 319 new Form D filings. Top raise: Stoke Space Technologies, Inc. ($1.13B). League tables by sector, standings by state, updated daily.",
    "source": "https://github.com/theguysaccount/espn-of-venture",
    "sitemaps": [
     {
@@ -335,11 +335,11 @@
      "children": [
       {
        "loc": "https://scores.silicontank.com/sitemap-pages.xml",
-       "lastmod": "2026-11-27"
+       "lastmod": "2026-12-04"
       },
       {
        "loc": "https://scores.silicontank.com/sitemap-companies-1.xml",
-       "lastmod": "2026-11-27"
+       "lastmod": "2026-12-04"
       }
      ]
     }
