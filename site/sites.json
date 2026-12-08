@@ -1,6 +1,6 @@
 {
  "host": "theguysaccount.github.io",
- "changed_at": "2026-12-07",
+ "changed_at": "2026-12-08",
  "grace_days": 3,
  "sites": [
   {
@@ -32,7 +32,7 @@
     {
      "url": "https://theguysaccount.github.io/ai-board-game-maker/sitemap.xml",
      "type": "urlset",
-     "count": 53,
+     "count": 54,
      "children": []
     }
    ],
@@ -253,13 +253,13 @@
    "url": "https://charities.systemicaltruism.org/",
    "kind": "domain",
    "title": "Charity Impact Media: where charities' money goes, from their IRS Form 990",
-   "description": "Free, sourced spending breakdowns of 25,526 US charities from their own Form 990 filings: program share, executive pay, revenue mix and trends. No ratings.",
+   "description": "Free, sourced spending breakdowns of 25,500 US charities from their own Form 990 filings: program share, executive pay, revenue mix and trends. No ratings.",
    "source": "https://github.com/theguysaccount/charity-impact-media",
    "sitemaps": [
     {
      "url": "https://charities.systemicaltruism.org/sitemap.xml",
      "type": "urlset",
-     "count": 25656,
+     "count": 25630,
      "children": []
     }
    ],
@@ -711,6 +711,17 @@
    "failing_since": null
   },
   {
+   "repo": "new-america",
+   "url": "https://theguysaccount.github.io/new-america/",
+   "kind": "path",
+   "title": "Open-Source Legislative Workspace — New America",
+   "description": "Open-source collaborative legislative workspace (CC0 1.0): Federal and State model bills, GPO PDFs, Open Books schemas, and participatory governance research.",
+   "source": "https://github.com/theguysaccount/new-america",
+   "sitemaps": [],
+   "first_seen": "2026-12-08",
+   "failing_since": null
+  },
+  {
    "repo": "open-robotics-nexus",
    "url": "https://nexus.roboticshouse.org/",
    "kind": "domain",
@@ -1006,7 +1017,7 @@
     {
      "url": "https://theguysaccount.github.io/symbaiosis-ai-video-editor/sitemap.xml",
      "type": "urlset",
-     "count": 13,
+     "count": 14,
      "children": []
     }
    ],
@@ -1126,7 +1137,7 @@
    "url": "https://whofunds.systemicaltruism.org/",
    "kind": "domain",
    "title": "WHOFUNDS: who funds whom, from IRS records",
-   "description": "See which private foundations fund any US nonprofit. 1,667,440 grant lines from 123,521 Form 990-PF returns (tax year 2023), matched to recipient EINs, every line linked to its IRS filing. Free, public domain.",
+   "description": "See which private foundations fund any US nonprofit. 1,667,353 grant lines from 123,520 Form 990-PF returns (tax year 2023), matched to recipient EINs, every line linked to its IRS filing. Free, public domain.",
    "source": "https://github.com/theguysaccount/whofunds-open-grant-graph",
    "sitemaps": [
     {
@@ -1136,51 +1147,51 @@
      "children": [
       {
        "loc": "https://whofunds.systemicaltruism.org/sitemap-1.xml.gz",
-       "lastmod": "2026-12-05"
+       "lastmod": "2026-12-07"
       },
       {
        "loc": "https://whofunds.systemicaltruism.org/sitemap-2.xml.gz",
-       "lastmod": "2026-12-05"
+       "lastmod": "2026-12-07"
       },
       {
        "loc": "https://whofunds.systemicaltruism.org/sitemap-3.xml.gz",
-       "lastmod": "2026-12-05"
+       "lastmod": "2026-12-07"
       },
       {
        "loc": "https://whofunds.systemicaltruism.org/sitemap-4.xml.gz",
-       "lastmod": "2026-12-05"
+       "lastmod": "2026-12-07"
       },
       {
        "loc": "https://whofunds.systemicaltruism.org/sitemap-5.xml.gz",
-       "lastmod": "2026-12-05"
+       "lastmod": "2026-12-07"
       },
       {
        "loc": "https://whofunds.systemicaltruism.org/sitemap-6.xml.gz",
-       "lastmod": "2026-12-05"
+       "lastmod": "2026-12-07"
       },
       {
        "loc": "https://whofunds.systemicaltruism.org/sitemap-7.xml.gz",
-       "lastmod": "2026-12-05"
+       "lastmod": "2026-12-07"
       },
       {
        "loc": "https://whofunds.systemicaltruism.org/sitemap-8.xml.gz",
-       "lastmod": "2026-12-05"
+       "lastmod": "2026-12-07"
       },
       {
        "loc": "https://whofunds.systemicaltruism.org/sitemap-9.xml.gz",
-       "lastmod": "2026-12-05"
+       "lastmod": "2026-12-07"
       },
       {
        "loc": "https://whofunds.systemicaltruism.org/sitemap-10.xml.gz",
-       "lastmod": "2026-12-05"
+       "lastmod": "2026-12-07"
       },
       {
        "loc": "https://whofunds.systemicaltruism.org/sitemap-11.xml.gz",
-       "lastmod": "2026-12-05"
+       "lastmod": "2026-12-07"
       },
       {
        "loc": "https://whofunds.systemicaltruism.org/sitemap-12.xml.gz",
-       "lastmod": "2026-12-05"
+       "lastmod": "2026-12-07"
       }
      ]
     }
