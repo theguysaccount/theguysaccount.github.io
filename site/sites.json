@@ -1,6 +1,6 @@
 {
  "host": "theguysaccount.github.io",
- "changed_at": "2026-12-11",
+ "changed_at": "2026-12-12",
  "grace_days": 3,
  "sites": [
   {
@@ -434,13 +434,13 @@
    "url": "https://humanityschecklist.org/",
    "kind": "domain",
    "title": "Humanity's Checklist | Six Root Causes of World Problems",
-   "description": "Every world problem grows from a few sources. Humanity's Checklist names the six and the beachhead that flips each one, and asks: what if $5 million, spent systemically, was all it took?",
+   "description": "Every world problem traces to six root causes. Humanity's Checklist pairs each with a buildable beachhead: what if $5 million could flip all six?",
    "source": "https://github.com/theguysaccount/humanityschecklist",
    "sitemaps": [
     {
      "url": "https://humanityschecklist.org/sitemap.xml",
      "type": "urlset",
-     "count": 24,
+     "count": 25,
      "children": []
     }
    ],
@@ -458,7 +458,7 @@
     {
      "url": "https://prophetventures.org/sitemap.xml",
      "type": "urlset",
-     "count": 66,
+     "count": 68,
      "children": []
     }
    ],
@@ -779,8 +779,8 @@
    "repo": "politicz",
    "url": "https://politicz.org/",
    "kind": "domain",
-   "title": "Politicz — Your city. Your voice. Your move.",
-   "description": "Find your local government, understand the rules for taking part, and turn something you care about into one practical next step.",
+   "title": "Politicz — Local Government Rules, Cities & Civic Action",
+   "description": "Find your local government, check open meetings & public-comment laws for all 50 US states and DC, and turn civic ideas into practical next steps.",
    "source": "https://github.com/theguysaccount/politicz",
    "sitemaps": [
     {
@@ -801,7 +801,7 @@
     {
      "url": "https://politicz.org/sitemap.xml",
      "type": "urlset",
-     "count": 56,
+     "count": 57,
      "children": []
     }
    ],
@@ -939,13 +939,13 @@
    "url": "https://thesituationmonitor.org/",
    "kind": "domain",
    "title": "The Situation Monitor — Live Hacks, Breaches and CVEs",
-   "description": "I am monitoring the situation. A live board of the hacks, breaches, exploited vulnerabilities and ransomware attacks happening now, from 25 public sources, with a master prompt teams use to check their exposure.",
+   "description": "Live cybersecurity situation room tracking hacks, breaches, CISA KEV exploits, and ransomware across 25 public sources, with an AI exposure prompt.",
    "source": "https://github.com/theguysaccount/situation-monitor",
    "sitemaps": [
     {
      "url": "https://thesituationmonitor.org/sitemap.xml",
      "type": "urlset",
-     "count": 1,
+     "count": 3,
      "children": []
     }
    ],
