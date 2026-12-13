@@ -1,6 +1,6 @@
 {
  "host": "theguysaccount.github.io",
- "changed_at": "2026-12-12",
+ "changed_at": "2026-12-13",
  "grace_days": 3,
  "sites": [
   {
@@ -86,7 +86,7 @@
     {
      "url": "https://theguysaccount.github.io/aligned-action-candidate-matcher/sitemap.xml",
      "type": "urlset",
-     "count": 856,
+     "count": 857,
      "children": []
     }
    ],
@@ -216,8 +216,8 @@
    "repo": "bootloaded",
    "url": "https://bootloaded.org/",
    "kind": "domain",
-   "title": "Bootloaded — If Bootloading Works, We Have the Cable Backwards",
-   "description": "Humanity calls itself the biological bootloader for superintelligence. Do the count: if bootloading works, we are almost certainly the bootloaded. A monograph, a fable, and seven live instruments built from one equation.",
+   "title": "Bootloaded — What if someone built us first?",
+   "description": "If we build a mind that can start a civilization, how likely are we to be the first? An essay, a fable, and seven experiments by Jack Jesionowski.",
    "source": "https://github.com/theguysaccount/bootloaded",
    "sitemaps": [
     {
@@ -325,7 +325,7 @@
    "url": "https://scores.silicontank.com/",
    "kind": "domain",
    "title": "This week's biggest startup raises from SEC Form D filings | Raise Scoreboard",
-   "description": "Week 49, 2026 (Nov 30 – Dec 6): $4.17B raised across 319 new Form D filings. Top raise: Stoke Space Technologies, Inc. ($1.13B). League tables by sector, standings by state, updated daily.",
+   "description": "Week 50, 2026 (Dec 7–13): $2.85B raised across 275 new Form D filings. Top raise: SignSplit PBC ($400M). League tables by sector, standings by state, updated daily.",
    "source": "https://github.com/theguysaccount/espn-of-venture",
    "sitemaps": [
     {
@@ -335,11 +335,11 @@
      "children": [
       {
        "loc": "https://scores.silicontank.com/sitemap-pages.xml",
-       "lastmod": "2026-12-04"
+       "lastmod": "2026-12-11"
       },
       {
        "loc": "https://scores.silicontank.com/sitemap-companies-1.xml",
-       "lastmod": "2026-12-04"
+       "lastmod": "2026-12-11"
       }
      ]
     }
