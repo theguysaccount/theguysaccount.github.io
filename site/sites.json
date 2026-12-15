@@ -1,6 +1,6 @@
 {
  "host": "theguysaccount.github.io",
- "changed_at": "2026-12-13",
+ "changed_at": "2026-12-15",
  "grace_days": 3,
  "sites": [
   {
@@ -223,7 +223,7 @@
     {
      "url": "https://bootloaded.org/sitemap.xml",
      "type": "urlset",
-     "count": 1,
+     "count": 3,
      "children": []
     }
    ],
@@ -358,7 +358,7 @@
     {
      "url": "https://theguysaccount.github.io/family-creed-generator/sitemap.xml",
      "type": "urlset",
-     "count": 59,
+     "count": 61,
      "children": []
     }
    ],
@@ -725,14 +725,14 @@
    "repo": "open-robotics-nexus",
    "url": "https://nexus.roboticshouse.org/",
    "kind": "domain",
-   "title": "Open Robotics Nexus",
-   "description": "A dashboard and research hub for open source robotics projects, resources, benchmarks, and discovery agents.",
+   "title": "Open Robotics Nexus — Open Humanoids, Arms & Home Robots",
+   "description": "Explore open-source humanoids, arms, hands, and home robotics ranked nightly by verified GitHub code, CAD, BOM, firmware, simulation, and license files.",
    "source": "https://github.com/theguysaccount/open-robotics-nexus",
    "sitemaps": [
     {
      "url": "https://nexus.roboticshouse.org/sitemap.xml",
      "type": "urlset",
-     "count": 46,
+     "count": 47,
      "children": []
     }
    ],
@@ -779,8 +779,8 @@
    "repo": "politicz",
    "url": "https://politicz.org/",
    "kind": "domain",
-   "title": "Politicz — Local Government Rules, Cities & Civic Action",
-   "description": "Find your local government, check open meetings & public-comment laws for all 50 US states and DC, and turn civic ideas into practical next steps.",
+   "title": "Politicz — Find City Council, 50-State Laws & Public Comment",
+   "description": "Look up your city council and county board by address, check 50-state & DC open-meeting and public-comment laws, and turn local issues into concrete action.",
    "source": "https://github.com/theguysaccount/politicz",
    "sitemaps": [
     {
