@@ -1,6 +1,6 @@
 {
  "host": "theguysaccount.github.io",
- "changed_at": "2026-12-15",
+ "changed_at": "2026-12-16",
  "grace_days": 3,
  "sites": [
   {
@@ -32,7 +32,7 @@
     {
      "url": "https://theguysaccount.github.io/ai-board-game-maker/sitemap.xml",
      "type": "urlset",
-     "count": 54,
+     "count": 55,
      "children": []
     }
    ],
@@ -335,11 +335,11 @@
      "children": [
       {
        "loc": "https://scores.silicontank.com/sitemap-pages.xml",
-       "lastmod": "2026-12-11"
+       "lastmod": "2026-12-14"
       },
       {
        "loc": "https://scores.silicontank.com/sitemap-companies-1.xml",
-       "lastmod": "2026-12-11"
+       "lastmod": "2026-12-14"
       }
      ]
     }
@@ -1017,7 +1017,7 @@
     {
      "url": "https://theguysaccount.github.io/symbaiosis-ai-video-editor/sitemap.xml",
      "type": "urlset",
-     "count": 14,
+     "count": 15,
      "children": []
     }
    ],
