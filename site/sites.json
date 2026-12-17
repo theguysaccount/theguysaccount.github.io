@@ -1,6 +1,6 @@
 {
  "host": "theguysaccount.github.io",
- "changed_at": "2026-12-16",
+ "changed_at": "2026-12-17",
  "grace_days": 3,
  "sites": [
   {
@@ -86,7 +86,7 @@
     {
      "url": "https://theguysaccount.github.io/aligned-action-candidate-matcher/sitemap.xml",
      "type": "urlset",
-     "count": 858,
+     "count": 868,
      "children": []
     }
    ],
@@ -335,11 +335,11 @@
      "children": [
       {
        "loc": "https://scores.silicontank.com/sitemap-pages.xml",
-       "lastmod": "2026-12-14"
+       "lastmod": "2026-12-15"
       },
       {
        "loc": "https://scores.silicontank.com/sitemap-companies-1.xml",
-       "lastmod": "2026-12-14"
+       "lastmod": "2026-12-15"
       }
      ]
     }
