@@ -1,6 +1,6 @@
 {
  "host": "theguysaccount.github.io",
- "changed_at": "2026-12-17",
+ "changed_at": "2026-12-18",
  "grace_days": 3,
  "sites": [
   {
@@ -335,11 +335,11 @@
      "children": [
       {
        "loc": "https://scores.silicontank.com/sitemap-pages.xml",
-       "lastmod": "2026-12-15"
+       "lastmod": "2026-12-16"
       },
       {
        "loc": "https://scores.silicontank.com/sitemap-companies-1.xml",
-       "lastmod": "2026-12-15"
+       "lastmod": "2026-12-16"
       }
      ]
     }
@@ -1082,8 +1082,8 @@
    "repo": "turing-gun-challenge",
    "url": "https://truhuman.org/",
    "kind": "domain",
-   "title": "Human or AI? A free quiz: can you spot AI writing? | Turing.gun",
-   "description": "Ten rounds of real human answers beside AI ones. Can you tell which is which? Free, no sign-up, scores you can share.",
+   "title": "TruHuman Quiz – Can You Spot AI Writing? | Turing.gun",
+   "description": "Play the free TruHuman quiz. Pick the AI answer in 10 pairs, see what gave it away after each round, then challenge a friend to beat your score. No sign-up.",
    "source": "https://github.com/theguysaccount/turing-gun-challenge",
    "sitemaps": [
     {
