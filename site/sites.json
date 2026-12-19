@@ -1,6 +1,6 @@
 {
  "host": "theguysaccount.github.io",
- "changed_at": "2026-12-18",
+ "changed_at": "2026-12-19",
  "grace_days": 3,
  "sites": [
   {
@@ -180,14 +180,14 @@
    "repo": "audiosage-podcaster-dashboards",
    "url": "https://dashboards.audiosage.org/",
    "kind": "domain",
-   "title": "AudioSage: podcast stats from real transcripts (signature phrases, talk pace)",
-   "description": "What top podcasters actually say: signature phrases, talk pace, topics and guests for 12 popular shows, counted from their own transcripts, each linked to the moment.",
+   "title": "AudioSage: What 12 Top Podcasts Actually Say (Transcript Stats & Signature Phrases)",
+   "description": "Compare talk pace, vocabulary variety, topics, guests, and moment-linked signature phrases across 12 podcasts (119 episodes, 1,442,695 transcript words).",
    "source": "https://github.com/theguysaccount/audiosage-podcaster-dashboards",
    "sitemaps": [
     {
      "url": "https://dashboards.audiosage.org/sitemap.xml",
      "type": "urlset",
-     "count": 82,
+     "count": 83,
      "children": []
     }
    ],
@@ -335,11 +335,11 @@
      "children": [
       {
        "loc": "https://scores.silicontank.com/sitemap-pages.xml",
-       "lastmod": "2026-12-16"
+       "lastmod": "2026-12-17"
       },
       {
        "loc": "https://scores.silicontank.com/sitemap-companies-1.xml",
-       "lastmod": "2026-12-16"
+       "lastmod": "2026-12-17"
       }
      ]
     }
