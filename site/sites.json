@@ -1,6 +1,6 @@
 {
  "host": "theguysaccount.github.io",
- "changed_at": "2026-12-19",
+ "changed_at": "2026-12-20",
  "grace_days": 3,
  "sites": [
   {
@@ -325,7 +325,7 @@
    "url": "https://scores.silicontank.com/",
    "kind": "domain",
    "title": "This week's biggest startup raises from SEC Form D filings | Raise Scoreboard",
-   "description": "Week 50, 2026 (Dec 7–13): $2.85B raised across 275 new Form D filings. Top raise: SignSplit PBC ($400M). League tables by sector, standings by state, updated daily.",
+   "description": "Week 51, 2026 (Dec 14–20): $2.90B raised across 311 new Form D filings. Top raise: jermond davis life estate & trust ($428M). League tables by sector, standings by state, updated daily.",
    "source": "https://github.com/theguysaccount/espn-of-venture",
    "sitemaps": [
     {
@@ -335,11 +335,11 @@
      "children": [
       {
        "loc": "https://scores.silicontank.com/sitemap-pages.xml",
-       "lastmod": "2026-12-17"
+       "lastmod": "2026-12-18"
       },
       {
        "loc": "https://scores.silicontank.com/sitemap-companies-1.xml",
-       "lastmod": "2026-12-17"
+       "lastmod": "2026-12-18"
       }
      ]
     }
@@ -458,7 +458,7 @@
     {
      "url": "https://prophetventures.org/sitemap.xml",
      "type": "urlset",
-     "count": 68,
+     "count": 67,
      "children": []
     }
    ],
@@ -945,7 +945,7 @@
     {
      "url": "https://thesituationmonitor.org/sitemap.xml",
      "type": "urlset",
-     "count": 3,
+     "count": 2,
      "children": []
     }
    ],
