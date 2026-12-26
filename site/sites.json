@@ -1,6 +1,6 @@
 {
  "host": "theguysaccount.github.io",
- "changed_at": "2026-12-25",
+ "changed_at": "2026-12-26",
  "grace_days": 3,
  "sites": [
   {
@@ -181,7 +181,7 @@
    "url": "https://dashboards.audiosage.org/",
    "kind": "domain",
    "title": "AudioSage: What 12 Top Podcasts Actually Say (Transcript Stats & Signature Phrases)",
-   "description": "Compare talk pace, vocabulary variety, topics, guests, and moment-linked signature phrases across 12 podcasts (119 episodes, 1,467,373 transcript words).",
+   "description": "Compare talk pace, vocabulary variety, topics, guests, and moment-linked signature phrases across 12 podcasts (119 episodes, 1,471,056 transcript words).",
    "source": "https://github.com/theguysaccount/audiosage-podcaster-dashboards",
    "sitemaps": [
     {
