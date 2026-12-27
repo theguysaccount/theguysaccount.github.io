@@ -1,6 +1,6 @@
 {
  "host": "theguysaccount.github.io",
- "changed_at": "2026-12-26",
+ "changed_at": "2026-12-27",
  "grace_days": 3,
  "sites": [
   {
@@ -499,13 +499,13 @@
    "url": "https://theguysaccount.github.io/independents-win-tracker/",
    "kind": "path",
    "title": "2026 results for independent candidates, and party-line voting in Congress | Independents Tracker",
-   "description": "How Kalshi and Polymarket resolved the 2026 House and Senate races of 10 independent candidates, with links to each market and the states' official results, plus a party-line score for every member of Congress.",
+   "description": "How Kalshi and Polymarket resolved the 2026 House and Senate races of 6 independent candidates, with links to each market and the states' official results, plus a party-line score for every member of Congress.",
    "source": "https://github.com/theguysaccount/independents-win-tracker",
    "sitemaps": [
     {
      "url": "https://theguysaccount.github.io/independents-win-tracker/sitemap.xml",
      "type": "urlset",
-     "count": 575,
+     "count": 571,
      "children": []
     }
    ],
