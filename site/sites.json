@@ -1,6 +1,6 @@
 {
  "host": "theguysaccount.github.io",
- "changed_at": "2026-12-27",
+ "changed_at": "2026-12-28",
  "grace_days": 3,
  "sites": [
   {
@@ -369,7 +369,7 @@
     {
      "url": "https://theguysaccount.github.io/family-creed-generator/sitemap.xml",
      "type": "urlset",
-     "count": 62,
+     "count": 63,
      "children": []
     }
    ],
