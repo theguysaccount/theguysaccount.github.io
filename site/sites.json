@@ -1,6 +1,6 @@
 {
  "host": "theguysaccount.github.io",
- "changed_at": "2026-12-28",
+ "changed_at": "2026-12-29",
  "grace_days": 3,
  "sites": [
   {
@@ -32,7 +32,7 @@
     {
      "url": "https://theguysaccount.github.io/ai-board-game-maker/sitemap.xml",
      "type": "urlset",
-     "count": 56,
+     "count": 57,
      "children": []
     }
    ],
@@ -181,7 +181,7 @@
    "url": "https://dashboards.audiosage.org/",
    "kind": "domain",
    "title": "AudioSage: What 12 Top Podcasts Actually Say (Transcript Stats & Signature Phrases)",
-   "description": "Compare talk pace, vocabulary variety, topics, guests, and moment-linked signature phrases across 12 podcasts (119 episodes, 1,471,056 transcript words).",
+   "description": "Compare talk pace, vocabulary variety, topics, guests, and moment-linked signature phrases across 12 podcasts (119 episodes, 1,481,058 transcript words).",
    "source": "https://github.com/theguysaccount/audiosage-podcaster-dashboards",
    "sitemaps": [
     {
@@ -1028,7 +1028,7 @@
     {
      "url": "https://theguysaccount.github.io/symbaiosis-ai-video-editor/sitemap.xml",
      "type": "urlset",
-     "count": 16,
+     "count": 17,
      "children": []
     }
    ],
