@@ -1,6 +1,6 @@
 {
  "host": "theguysaccount.github.io",
- "changed_at": "2026-12-29",
+ "changed_at": "2026-12-30",
  "grace_days": 3,
  "sites": [
   {
@@ -336,7 +336,7 @@
    "url": "https://scores.silicontank.com/",
    "kind": "domain",
    "title": "This week's biggest startup raises from SEC Form D filings | Raise Scoreboard",
-   "description": "Week 51, 2026 (Dec 14–20): $2.31B raised across 294 new Form D filings. Top raise: PNC LIHTC Fund 108, LLC ($210M). League tables by sector, standings by state, updated daily.",
+   "description": "Week 52, 2026 (Dec 21–27): $2.02B raised across 203 new Form D filings. Top raise: Exa Labs Inc. ($464M). League tables by sector, standings by state, updated daily.",
    "source": "https://github.com/theguysaccount/espn-of-venture",
    "sitemaps": [
     {
@@ -346,11 +346,11 @@
      "children": [
       {
        "loc": "https://scores.silicontank.com/sitemap-pages.xml",
-       "lastmod": "2026-12-23"
+       "lastmod": "2026-12-28"
       },
       {
        "loc": "https://scores.silicontank.com/sitemap-companies-1.xml",
-       "lastmod": "2026-12-23"
+       "lastmod": "2026-12-28"
       }
      ]
     }
@@ -902,7 +902,7 @@
     {
      "url": "https://videos.entermyrabbithole.com/sitemap.xml",
      "type": "urlset",
-     "count": 17,
+     "count": 18,
      "children": []
     }
    ],
