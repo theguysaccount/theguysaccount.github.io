@@ -1,6 +1,6 @@
 {
  "host": "theguysaccount.github.io",
- "changed_at": "2026-12-31",
+ "changed_at": "2027-01-01",
  "grace_days": 3,
  "sites": [
   {
@@ -346,11 +346,11 @@
      "children": [
       {
        "loc": "https://scores.silicontank.com/sitemap-pages.xml",
-       "lastmod": "2026-12-29"
+       "lastmod": "2026-12-30"
       },
       {
        "loc": "https://scores.silicontank.com/sitemap-companies-1.xml",
-       "lastmod": "2026-12-29"
+       "lastmod": "2026-12-30"
       }
      ]
     }
